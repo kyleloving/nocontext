@@ -1,13 +1,6 @@
 {
   "Cloudflare Radar": [
     {
-      "ts": "2026-11-20T18:48:13Z",
-      "status": "up",
-      "latency_ms": 55,
-      "note": "HTTP 401 (auth required)",
-      "transport": "streamable-http"
-    },
-    {
       "ts": "2026-11-21T00:25:23Z",
       "status": "up",
       "latency_ms": 54,
@@ -629,16 +622,16 @@
       "latency_ms": 77,
       "note": "HTTP 401 (auth required)",
       "transport": "streamable-http"
+    },
+    {
+      "ts": "2026-12-22T17:45:51Z",
+      "status": "up",
+      "latency_ms": 64,
+      "note": "HTTP 401 (auth required)",
+      "transport": "streamable-http"
     }
   ],
   "Microsoft Learn": [
-    {
-      "ts": "2026-11-20T18:48:13Z",
-      "status": "up",
-      "latency_ms": 150,
-      "note": null,
-      "transport": "streamable-http"
-    },
     {
       "ts": "2026-11-21T00:25:23Z",
       "status": "up",
@@ -1261,16 +1254,16 @@
       "latency_ms": 179,
       "note": null,
       "transport": "streamable-http"
+    },
+    {
+      "ts": "2026-12-22T17:45:51Z",
+      "status": "up",
+      "latency_ms": 261,
+      "note": null,
+      "transport": "streamable-http"
     }
   ],
   "GitHub Copilot": [
-    {
-      "ts": "2026-11-20T18:48:13Z",
-      "status": "up",
-      "latency_ms": 309,
-      "note": "HTTP 401 (auth required)",
-      "transport": "streamable-http"
-    },
     {
       "ts": "2026-11-21T00:25:23Z",
       "status": "up",
@@ -1893,15 +1886,16 @@
       "latency_ms": 213,
       "note": "HTTP 401 (auth required)",
       "transport": "streamable-http"
+    },
+    {
+      "ts": "2026-12-22T17:45:51Z",
+      "status": "up",
+      "latency_ms": 348,
+      "note": "HTTP 401 (auth required)",
+      "transport": "streamable-http"
     }
   ],
   "Sentry": [
-    {
-      "ts": "2026-11-20T18:48:13Z",
-      "status": "down",
-      "latency_ms": 131,
-      "error": "GET /sse did not return SSE stream"
-    },
     {
       "ts": "2026-11-21T00:25:23Z",
       "status": "down",
@@ -2435,15 +2429,15 @@
       "status": "down",
       "latency_ms": 83,
       "error": "GET /sse did not return SSE stream"
+    },
+    {
+      "ts": "2026-12-22T17:45:51Z",
+      "status": "down",
+      "latency_ms": 59,
+      "error": "GET /sse did not return SSE stream"
     }
   ],
   "Linear": [
-    {
-      "ts": "2026-11-20T18:48:13Z",
-      "status": "down",
-      "latency_ms": 97,
-      "error": "GET /sse did not return SSE stream"
-    },
     {
       "ts": "2026-11-21T00:25:23Z",
       "status": "down",
@@ -2977,16 +2971,15 @@
       "status": "down",
       "latency_ms": 37,
       "error": "GET /sse did not return SSE stream"
+    },
+    {
+      "ts": "2026-12-22T17:45:51Z",
+      "status": "down",
+      "latency_ms": 46,
+      "error": "GET /sse did not return SSE stream"
     }
   ],
   "Figma": [
-    {
-      "ts": "2026-11-20T18:48:13Z",
-      "status": "up",
-      "latency_ms": 83,
-      "note": "HTTP 401 (auth required)",
-      "transport": "streamable-http"
-    },
     {
       "ts": "2026-11-21T00:25:23Z",
       "status": "up",
@@ -3609,15 +3602,16 @@
       "latency_ms": 151,
       "note": "HTTP 401 (auth required)",
       "transport": "streamable-http"
+    },
+    {
+      "ts": "2026-12-22T17:45:51Z",
+      "status": "up",
+      "latency_ms": 50,
+      "note": "HTTP 401 (auth required)",
+      "transport": "streamable-http"
     }
   ],
   "Semgrep": [
-    {
-      "ts": "2026-11-20T18:48:13Z",
-      "status": "down",
-      "latency_ms": 124,
-      "error": "GET /sse did not return SSE stream"
-    },
     {
       "ts": "2026-11-21T00:25:23Z",
       "status": "down",
@@ -4151,16 +4145,15 @@
       "status": "down",
       "latency_ms": 306,
       "error": "GET /sse did not return SSE stream"
+    },
+    {
+      "ts": "2026-12-22T17:45:51Z",
+      "status": "down",
+      "latency_ms": 91,
+      "error": "GET /sse did not return SSE stream"
     }
   ],
   "DeepWiki": [
-    {
-      "ts": "2026-11-20T18:48:13Z",
-      "status": "up",
-      "latency_ms": 160,
-      "note": null,
-      "transport": "streamable-http"
-    },
     {
       "ts": "2026-11-21T00:25:23Z",
       "status": "up",
@@ -4783,16 +4776,16 @@
       "latency_ms": 241,
       "note": null,
       "transport": "streamable-http"
+    },
+    {
+      "ts": "2026-12-22T17:45:51Z",
+      "status": "up",
+      "latency_ms": 58,
+      "note": null,
+      "transport": "streamable-http"
     }
   ],
   "Atlassian": [
-    {
-      "ts": "2026-11-20T18:48:13Z",
-      "status": "up",
-      "latency_ms": 95,
-      "note": "HTTP 401 (auth required)",
-      "transport": "legacy-sse"
-    },
     {
       "ts": "2026-11-21T00:25:23Z",
       "status": "up",
@@ -5415,15 +5408,16 @@
       "latency_ms": 103,
       "note": "HTTP 401 (auth required)",
       "transport": "legacy-sse"
+    },
+    {
+      "ts": "2026-12-22T17:45:51Z",
+      "status": "up",
+      "latency_ms": 32,
+      "note": "HTTP 401 (auth required)",
+      "transport": "legacy-sse"
     }
   ],
   "Asana": [
-    {
-      "ts": "2026-11-20T18:48:13Z",
-      "status": "down",
-      "latency_ms": 341,
-      "error": "GET /sse did not return SSE stream"
-    },
     {
       "ts": "2026-11-21T00:25:23Z",
       "status": "down",
@@ -5957,16 +5951,15 @@
       "status": "down",
       "latency_ms": 192,
       "error": "GET /sse did not return SSE stream"
+    },
+    {
+      "ts": "2026-12-22T17:45:51Z",
+      "status": "down",
+      "latency_ms": 136,
+      "error": "GET /sse did not return SSE stream"
     }
   ],
   "Notion": [
-    {
-      "ts": "2026-11-20T18:48:13Z",
-      "status": "up",
-      "latency_ms": 48,
-      "note": "HTTP 401 (auth required)",
-      "transport": "streamable-http"
-    },
     {
       "ts": "2026-11-21T00:25:23Z",
       "status": "up",
@@ -6589,16 +6582,16 @@
       "latency_ms": 41,
       "note": "HTTP 401 (auth required)",
       "transport": "streamable-http"
+    },
+    {
+      "ts": "2026-12-22T17:45:51Z",
+      "status": "up",
+      "latency_ms": 42,
+      "note": "HTTP 401 (auth required)",
+      "transport": "streamable-http"
     }
   ],
   "Intercom": [
-    {
-      "ts": "2026-11-20T18:48:13Z",
-      "status": "up",
-      "latency_ms": 104,
-      "note": "HTTP 401 (auth required)",
-      "transport": "legacy-sse"
-    },
     {
       "ts": "2026-11-21T00:25:23Z",
       "status": "up",
@@ -7221,16 +7214,16 @@
       "latency_ms": 69,
       "note": "HTTP 401 (auth required)",
       "transport": "legacy-sse"
+    },
+    {
+      "ts": "2026-12-22T17:45:51Z",
+      "status": "up",
+      "latency_ms": 73,
+      "note": "HTTP 401 (auth required)",
+      "transport": "legacy-sse"
     }
   ],
   "Cloudflare": [
-    {
-      "ts": "2026-11-20T18:48:13Z",
-      "status": "up",
-      "latency_ms": 56,
-      "note": "HTTP 401 (auth required)",
-      "transport": "streamable-http"
-    },
     {
       "ts": "2026-11-21T00:25:23Z",
       "status": "up",
@@ -7853,15 +7846,16 @@
       "latency_ms": 47,
       "note": "HTTP 401 (auth required)",
       "transport": "streamable-http"
+    },
+    {
+      "ts": "2026-12-22T17:45:51Z",
+      "status": "up",
+      "latency_ms": 48,
+      "note": "HTTP 401 (auth required)",
+      "transport": "streamable-http"
     }
   ],
   "Neon": [
-    {
-      "ts": "2026-11-20T18:48:13Z",
-      "status": "down",
-      "latency_ms": 180,
-      "error": "GET /sse did not return SSE stream"
-    },
     {
       "ts": "2026-11-21T00:25:23Z",
       "status": "down",
@@ -8395,16 +8389,15 @@
       "status": "down",
       "latency_ms": 189,
       "error": "GET /sse did not return SSE stream"
+    },
+    {
+      "ts": "2026-12-22T17:45:51Z",
+      "status": "down",
+      "latency_ms": 135,
+      "error": "GET /sse did not return SSE stream"
     }
   ],
   "Supabase": [
-    {
-      "ts": "2026-11-20T18:48:13Z",
-      "status": "up",
-      "latency_ms": 83,
-      "note": "HTTP 401 (auth required)",
-      "transport": "streamable-http"
-    },
     {
       "ts": "2026-11-21T00:25:23Z",
       "status": "up",
@@ -9027,16 +9020,16 @@
       "latency_ms": 97,
       "note": "HTTP 401 (auth required)",
       "transport": "streamable-http"
+    },
+    {
+      "ts": "2026-12-22T17:45:51Z",
+      "status": "up",
+      "latency_ms": 69,
+      "note": "HTTP 401 (auth required)",
+      "transport": "streamable-http"
     }
   ],
   "PayPal": [
-    {
-      "ts": "2026-11-20T18:48:13Z",
-      "status": "up",
-      "latency_ms": 104,
-      "note": "HTTP 401 (auth required)",
-      "transport": "legacy-sse"
-    },
     {
       "ts": "2026-11-21T00:25:23Z",
       "status": "up",
@@ -9659,16 +9652,16 @@
       "latency_ms": 96,
       "note": "HTTP 401 (auth required)",
       "transport": "legacy-sse"
+    },
+    {
+      "ts": "2026-12-22T17:45:51Z",
+      "status": "up",
+      "latency_ms": 195,
+      "note": "HTTP 401 (auth required)",
+      "transport": "legacy-sse"
     }
   ],
   "Square": [
-    {
-      "ts": "2026-11-20T18:48:13Z",
-      "status": "up",
-      "latency_ms": 87,
-      "note": "HTTP 401 (auth required)",
-      "transport": "legacy-sse"
-    },
     {
       "ts": "2026-11-21T00:25:23Z",
       "status": "up",
@@ -10291,16 +10284,16 @@
       "latency_ms": 72,
       "note": "HTTP 401 (auth required)",
       "transport": "legacy-sse"
+    },
+    {
+      "ts": "2026-12-22T17:45:51Z",
+      "status": "up",
+      "latency_ms": 42,
+      "note": "HTTP 401 (auth required)",
+      "transport": "legacy-sse"
     }
   ],
   "Webflow": [
-    {
-      "ts": "2026-11-20T18:48:13Z",
-      "status": "up",
-      "latency_ms": 1138,
-      "note": "HTTP 401 (auth required)",
-      "transport": "legacy-sse"
-    },
     {
       "ts": "2026-11-21T00:25:23Z",
       "status": "up",
@@ -10923,16 +10916,16 @@
       "latency_ms": 76,
       "note": "HTTP 401 (auth required)",
       "transport": "legacy-sse"
+    },
+    {
+      "ts": "2026-12-22T17:45:51Z",
+      "status": "up",
+      "latency_ms": 50,
+      "note": "HTTP 401 (auth required)",
+      "transport": "legacy-sse"
     }
   ],
   "Wix": [
-    {
-      "ts": "2026-11-20T18:48:13Z",
-      "status": "up",
-      "latency_ms": 132,
-      "note": "HTTP 401 (auth required)",
-      "transport": "legacy-sse"
-    },
     {
       "ts": "2026-11-21T00:25:23Z",
       "status": "up",
@@ -11555,16 +11548,16 @@
       "latency_ms": 40,
       "note": "HTTP 401 (auth required)",
       "transport": "legacy-sse"
+    },
+    {
+      "ts": "2026-12-22T17:45:51Z",
+      "status": "up",
+      "latency_ms": 95,
+      "note": "HTTP 401 (auth required)",
+      "transport": "legacy-sse"
     }
   ],
   "CoinGecko": [
-    {
-      "ts": "2026-11-20T18:48:13Z",
-      "status": "up",
-      "latency_ms": 611,
-      "note": "legacy SSE transport",
-      "transport": "legacy-sse"
-    },
     {
       "ts": "2026-11-21T00:25:23Z",
       "status": "up",
@@ -12187,16 +12180,16 @@
       "latency_ms": 419,
       "note": "legacy SSE transport",
       "transport": "legacy-sse"
+    },
+    {
+      "ts": "2026-12-22T17:45:51Z",
+      "status": "up",
+      "latency_ms": 734,
+      "note": "legacy SSE transport",
+      "transport": "legacy-sse"
     }
   ],
   "Ahrefs": [
-    {
-      "ts": "2026-11-20T18:48:13Z",
-      "status": "up",
-      "latency_ms": 131,
-      "note": "HTTP 401 (auth required)",
-      "transport": "streamable-http"
-    },
     {
       "ts": "2026-11-21T00:25:23Z",
       "status": "up",
@@ -12819,16 +12812,16 @@
       "latency_ms": 88,
       "note": "HTTP 401 (auth required)",
       "transport": "streamable-http"
+    },
+    {
+      "ts": "2026-12-22T17:45:51Z",
+      "status": "up",
+      "latency_ms": 113,
+      "note": "HTTP 401 (auth required)",
+      "transport": "streamable-http"
     }
   ],
   "Globalping": [
-    {
-      "ts": "2026-11-20T18:48:13Z",
-      "status": "up",
-      "latency_ms": 207,
-      "note": "HTTP 401 (auth required)",
-      "transport": "legacy-sse"
-    },
     {
       "ts": "2026-11-21T00:25:23Z",
       "status": "up",
@@ -13449,6 +13442,13 @@
       "ts": "2026-12-22T10:45:58Z",
       "status": "up",
       "latency_ms": 294,
+      "note": "HTTP 401 (auth required)",
+      "transport": "legacy-sse"
+    },
+    {
+      "ts": "2026-12-22T17:45:51Z",
+      "status": "up",
+      "latency_ms": 153,
       "note": "HTTP 401 (auth required)",
       "transport": "legacy-sse"
     }
